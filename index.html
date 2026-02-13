@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pendem Chithra - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #111;
+      color: #333;
+    }
+    #slider-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      z-index: 0;
+    }
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      animation: slideShow 20s infinite;
+    }
+    .slide:nth-child(1) { animation-delay: 0s; }
+    .slide:nth-child(2) { animation-delay: 5s; }
+    .slide:nth-child(3) { animation-delay: 10s; }
+    .slide:nth-child(4) { animation-delay: 15s; }
+    @keyframes slideShow {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      25% { opacity: 1; }
+      30% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    main {
+      position: relative;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.95);
+    }
+    header {
+      background: linear-gradient(to right, #2c3e50, #4ca1af);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    section {
+      padding: 30px 40px;
+      max-width: 900px;
+      margin: 20px auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 {
+      border-left: 5px solid #4ca1af;
+      padding-left: 15px;
+      color: #2c3e50;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .social a {
+      margin-right: 15px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #333;
+    }
+    .social a:hover {
+      color: #4ca1af;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div id="slider-bg">
+    <img class="slide" src="https://source.unsplash.com/1920x1080/?technology" alt="Tech">
+    <img class="slide" src="https://source.unsplash.com/1920x1080/?ai,code" alt="AI">
+    <img class="slide" src="https://source.unsplash.com/1920x1080/?computer" alt="Computer">
+    <img class="slide" src="https://source.unsplash.com/1920x1080/?developer" alt="Dev">
+  </div>
+
+  <main>
+    <header>
+      <h1>Pendem Chithra</h1>
+      <p>Student | CSE - AI & ML</p>
+    </header>
+
+    <section>
+      <h2>Personal Information</h2>
+      <p><strong>Hall Ticket No:</strong> 2303A52137</p>
+      <p><strong>Email:</strong> <a href="mailto:Chithrapendem329@gmail.com">Chithrapendem329@gmail.com</a></p>
+      <p><strong>Phone:</strong> +91 7993116057</p>
+      <p><strong>Address:</strong> Bawarajupally, Ghanpur, Jayashankar</p>
+    </section>
+
+    <section>
+      <h2>Educational Background</h2>
+      <ul>
+        <li><strong>SSC:</strong> SRI NARAYANA HIGH SCHOOL (2021) - 10 CGPA</li>
+        <li><strong>Intermediate:</strong> VAAG DEVI JUNIOR COLLEGE (2023) - 9.7 CGPA</li>
+        <li><strong>B.Tech Current CGPA:</strong> 9.1</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Skills & Interests</h2>
+      <ul>
+        <li>Python, Java, Data Structures</li>
+        <li>AIML, DSA, Coding</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li>Networking Basics - Cisco</li>
+        <li>Endpoint Security - Cisco</li>
+        <li>Data Analytics Essentials - Cisco</li>
+        <li>Junior Cybersecurity Analyst Path - Cisco</li>
+        <li>Computer Networks - Saylor Academy</li>
+        <li>Java Programming - Coursera</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Internships</h2>
+      <ul>
+        <li>AICTE Internship (Jul 2024 - Present, 6 months)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Social & Coding Links</h2>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/chithra-pendem-6086622a7/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://leetcode.com/u/Kvobjot2uy/" target="_blank"><i class="fab fa-code"></i> LeetCode</a>
+        <a href="https://www.hackerrank.com/profile/chithrapendem329" target="_blank"><i class="fab fa-hackerrank"></i> HackerRank</a>
+        <a href="https://github.com/2303A52137" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Goals</h2>
+      <ul>
+        <li><strong>Goal:</strong> Develop a Startup company</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© 2026 Pendem Chithra | Portfolio</p>
+    </footer>
+  </main>
+</body>
+</html>
